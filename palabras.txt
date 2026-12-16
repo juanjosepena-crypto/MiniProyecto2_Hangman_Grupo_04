@@ -1,0 +1,15 @@
+palabra
+programacion
+computador
+ahorcado
+teclado
+universidad
+ventana
+evento
+archivo
+controlador
+modelo
+vista
+interfaz
+java
+pantalla
